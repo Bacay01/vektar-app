@@ -46,7 +46,7 @@ export default function Signature() {
 
   function send() {
     const msg = [
-      "Hello Vektar, I'd like a custom signature scent.",
+      "Hello Ambrelle, I'd like a custom signature scent.",
       `Name: ${details.name.trim()}`,
       `Phone: ${details.phone.trim()}`,
       `For: ${answers.for}`,
@@ -66,7 +66,7 @@ export default function Signature() {
       <main className="flex h-full flex-col items-center justify-center px-8 text-center">
         <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring", stiffness: 260, damping: 18 }} className="grid h-20 w-20 place-items-center rounded-full bg-gold text-3xl text-white">✓</motion.div>
         <h1 className="mt-6 font-serif text-3xl">Request sent</h1>
-        <p className="mt-2 max-w-[16rem] text-sm text-muted">Vektar will reply on WhatsApp to discuss your blend, bottle size and price.</p>
+        <p className="mt-2 max-w-[16rem] text-sm text-muted">We&apos;ll reply on WhatsApp to discuss your blend, bottle size and price.</p>
         <Link href="/home" className="mt-8 rounded-full bg-ink px-6 py-3 text-sm text-ivory">Back to shop</Link>
       </main>
     );
@@ -86,7 +86,7 @@ export default function Signature() {
         <div className="mt-4 h-1 overflow-hidden rounded-full bg-line">
           <motion.div className="h-full bg-gold" animate={{ width: `${((i + 1) / total) * 100}%` }} transition={{ type: "spring", stiffness: 140, damping: 22 }} />
         </div>
-        <p className="mt-6 text-[10px] uppercase tracking-[0.3em] text-gold-deep">Signature scent · blended by Vektar</p>
+        <p className="mt-6 text-[10px] uppercase tracking-[0.3em] text-gold-deep">Signature scent · blended for you</p>
       </header>
 
       <div className="no-scrollbar flex-1 overflow-y-auto px-6 pb-6">
@@ -117,7 +117,7 @@ export default function Signature() {
             ) : (
               <>
                 <h1 className="mt-2 font-serif text-[34px] font-medium leading-tight">Almost there</h1>
-                <p className="mt-1 text-sm text-muted">Vektar will reach you on WhatsApp to finish your blend.</p>
+                <p className="mt-1 text-sm text-muted">We&apos;ll reach you on WhatsApp to finish your blend.</p>
                 <div className="mt-6 space-y-3">
                   <input className={field} placeholder="Your name" autoComplete="name" value={details.name} onChange={(e) => setDetails({ ...details, name: e.target.value })} />
                   <input className={field} placeholder="WhatsApp number" type="tel" inputMode="numeric" autoComplete="tel" value={details.phone} onChange={(e) => setDetails({ ...details, phone: e.target.value })} />

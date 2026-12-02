@@ -12,7 +12,7 @@ export default function OrderPlaced() {
   useEffect(() => {
     try {
       // eslint-disable-next-line react-hooks/set-state-in-effect
-      setOrder(JSON.parse(sessionStorage.getItem("vektar-last-order") || "null"));
+      setOrder(JSON.parse(sessionStorage.getItem("ambrelle-last-order") || "null"));
     } catch {}
   }, []);
 

@@ -117,21 +117,21 @@ export default function ProductView({ slug }) {
           )}
 
 
-          {/* Vektar's take */}
+          {/* our take */}
           {review ? (
             <div className="mt-6 rounded-[22px] border border-gold/40 bg-white p-4">
-              <p className="text-[10px] uppercase tracking-[0.25em] text-gold-deep">Vektar&apos;s take</p>
+              <p className="text-[10px] uppercase tracking-[0.25em] text-gold-deep">Our take</p>
               <p className="mt-2 font-serif text-lg leading-snug">“{review.verdict}”</p>
               <dl className="mt-3 grid grid-cols-2 gap-2 text-xs">
                 {review.longevity && (<div><dt className="text-muted">Lasts</dt><dd>{review.longevity}</dd></div>)}
                 {review.wearWhen && (<div><dt className="text-muted">Wear it</dt><dd>{review.wearWhen}</dd></div>)}
               </dl>
               {review.tiktok && (
-                <a href={review.tiktok} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs text-gold-deep underline underline-offset-4">Watch her review ↗</a>
+                <a href={review.tiktok} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs text-gold-deep underline underline-offset-4">Watch the review ↗</a>
               )}
             </div>
           ) : SHOW_PLACEHOLDERS ? (
-            <div className="mt-6 rounded-[22px] border border-dashed border-line p-4 text-xs text-muted">Vektar&apos;s take — her review of this scent goes here (lib/content.js)</div>
+            <div className="mt-6 rounded-[22px] border border-dashed border-line p-4 text-xs text-muted">Our take — a review of this scent goes here (lib/content.js)</div>
           ) : null}
 
           {/* layering combos */}
@@ -143,12 +143,12 @@ export default function ProductView({ slug }) {
               </div>
             </div>
           ) : SHOW_PLACEHOLDERS ? (
-            <div className="mt-3 rounded-[22px] border border-dashed border-line p-4 text-xs text-muted">Layer it with — her combo advice goes here (lib/content.js)</div>
+            <div className="mt-3 rounded-[22px] border border-dashed border-line p-4 text-xs text-muted">Layer it with — combo advice goes here (lib/content.js)</div>
           ) : null}
 
           <ul className="mt-6 space-y-2 text-sm text-muted">
             <li>Free delivery on orders above {naira(50000)}</li>
-            <li>Ibadan in 1–2 days · pickup at Prime Mall, Bodija</li>
+            <li>Ibadan in 1–2 days · pickup in store</li>
             <li>14-day returns</li>
           </ul>
         </motion.section>

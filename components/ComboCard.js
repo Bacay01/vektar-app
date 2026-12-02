@@ -22,7 +22,7 @@ export default function ComboCard({ combo, className = "" }) {
 
   return (
     <div className={`rounded-[24px] bg-ink p-4 text-ivory ${className}`}>
-      <p className="text-[10px] uppercase tracking-[0.25em] text-gold">Vektar combo</p>
+      <p className="text-[10px] uppercase tracking-[0.25em] text-gold">Ambrelle combo</p>
       <p className="mt-1 font-serif text-xl">{combo.title}</p>
       <div className="mt-3 flex items-center gap-2">
         {items.map((p, i) => (

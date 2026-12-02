@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import Link from "next/link";
+import { Monogram } from "@/components/Wordmark";
 import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
 import MorphButton from "@/components/MorphButton";
@@ -33,12 +34,10 @@ export default function Welcome() {
         transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
         className="relative h-[60%] overflow-hidden rounded-b-[36px]"
       >
-        <Image src="/brand/hero.jpg" alt="Bois Impérial by Essential Parfums at Vektar" fill priority sizes="390px" className="object-cover" />
+        <Image src="/brand/hero.jpg" alt="Perfume bottle" fill priority sizes="390px" className="object-cover" />
         <div className="absolute inset-0 bg-linear-to-b from-black/30 via-transparent to-black/50" />
         <div className="absolute left-5 top-5 grid h-14 w-14 place-items-center rounded-full bg-ink/70 backdrop-blur-sm">
-          <div className="relative h-10 w-10">
-            <Image src="/brand/vektar-crest.png" alt="" fill sizes="40px" className="object-contain" />
-          </div>
+          <Monogram tone="light" className="h-10 w-10 border-0 text-3xl" />
         </div>
       </motion.div>
 
@@ -47,7 +46,7 @@ export default function Welcome() {
 
       <div className="relative flex flex-1 flex-col px-7 pb-10 pt-8">
         <motion.p custom={0} variants={fadeUp} initial="hidden" animate="show" className="text-[11px] uppercase tracking-[0.3em] text-gold-deep">
-          Vektar · Prime Mall, Bodija
+          Ambrelle · Ibadan
         </motion.p>
         <motion.h1 custom={1} variants={fadeUp} initial="hidden" animate="show" className="mt-3 font-serif text-[44px] font-medium leading-[0.95]">
           Your Signature
@@ -55,7 +54,7 @@ export default function Welcome() {
           Awaits
         </motion.h1>
         <motion.p custom={2} variants={fadeUp} initial="hidden" animate="show" className="mt-4 max-w-[17rem] text-sm leading-relaxed text-muted">
-          400+ authentic designer, niche and Arabian fragrances — delivered across Nigeria.
+          Designer, niche and Arabian fragrances — delivered across Nigeria.
         </motion.p>
 
         <motion.div custom={3} variants={fadeUp} initial="hidden" animate="show" className="mt-auto space-y-3">

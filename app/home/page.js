@@ -3,6 +3,7 @@
 import { useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { Monogram } from "@/components/Wordmark";
 import { motion, AnimatePresence } from "motion/react";
 import { products } from "@/lib/products";
 import { categoryLabels, naira, tintFor } from "@/lib/format";
@@ -40,12 +41,10 @@ export default function Home() {
         {/* header */}
         <header className="flex items-center justify-between px-6 pt-6">
           <div>
-            <p className="text-xs text-muted">Welcome to Vektar</p>
+            <p className="text-xs text-muted">Welcome to Ambrelle</p>
             <h1 className="font-serif text-3xl font-medium leading-tight">Find your scent</h1>
           </div>
-          <div className="relative h-11 w-11">
-            <Image src="/brand/vektar-crest.png" alt="Vektar" fill sizes="44px" className="object-contain" />
-          </div>
+          <Monogram className="h-11 w-11 text-2xl" />
         </header>
 
         {/* search */}
@@ -111,7 +110,7 @@ export default function Home() {
         <Link href="/signature" className="relative mx-6 mt-8 block overflow-hidden rounded-[26px] border border-gold/40 bg-linear-to-br from-[#f3ead9] to-[#e5d4b4] p-6">
           <span aria-hidden="true" className="absolute -right-6 bottom-6 h-2 w-36 -rotate-[52deg] rounded-full bg-ivory/60" />
           <p className="text-[10px] uppercase tracking-[0.3em] text-gold-deep">Bespoke</p>
-          <p className="mt-2 max-w-[15rem] font-serif text-2xl leading-tight">Your own signature scent, blended by Vektar</p>
+          <p className="mt-2 max-w-[15rem] font-serif text-2xl leading-tight">Your own signature scent, blended for you</p>
           <p className="mt-2 max-w-[15rem] text-xs text-muted">Tell us what you love — we&apos;ll create a scent no one else wears.</p>
           <span className="mt-4 inline-block rounded-full bg-ink px-5 py-2.5 text-xs text-ivory">Create mine →</span>
         </Link>
@@ -121,14 +120,14 @@ export default function Home() {
           <section className="mt-8">
             <div className="flex items-baseline justify-between px-6">
               <h2 className="font-serif text-2xl font-medium">Layering combos</h2>
-              <span className="text-xs text-muted">Her pairings</span>
+              <span className="text-xs text-muted">Our pairings</span>
             </div>
             {combos.length > 0 ? (
               <div className="no-scrollbar mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6">
                 {combos.map((c) => (<ComboCard key={c.id} combo={c} className="w-[85%] shrink-0 snap-start" />))}
               </div>
             ) : (
-              <div className="mx-6 mt-4 rounded-[22px] border border-dashed border-line p-4 text-xs text-muted">Her layering combos go here (lib/content.js)</div>
+              <div className="mx-6 mt-4 rounded-[22px] border border-dashed border-line p-4 text-xs text-muted">Layering combos go here (lib/content.js)</div>
             )}
           </section>
         )}

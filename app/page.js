@@ -1,11 +1,9 @@
 "use client";
 
 import { useEffect } from "react";
-import Image from "next/image";
+import { Wordmark } from "@/components/Wordmark";
 import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
-
-const hasLogo = true;
 
 const stripes = [
   { top: "-6%", right: "-18%", w: "70%", delay: 0.1 },
@@ -43,16 +41,7 @@ export default function Splash() {
         transition={{ duration: 1.1, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-10 text-center"
       >
-        {hasLogo ? (
-          <div className="relative mx-auto h-44 w-56">
-            <Image src="/brand/vektar-logo.png" alt="Vektar Luxury and Lifestyle" fill priority sizes="224px" className="object-contain" />
-          </div>
-        ) : (
-          <>
-            <p className="text-5xl font-medium tracking-[0.18em] text-gold-deep">VEKTAR</p>
-            <p className="mt-2 font-serif text-sm uppercase tracking-[0.25em] text-gold-deep">Luxury and Lifestyle</p>
-          </>
-        )}
+        <Wordmark tagline className="text-5xl" />
         <motion.div
           initial={{ scaleX: 0 }}
           animate={{ scaleX: 1 }}

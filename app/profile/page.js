@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import { Monogram } from "@/components/Wordmark";
 import Link from "next/link";
 import { motion } from "motion/react";
 import BottomNav from "@/components/BottomNav";
@@ -9,14 +10,13 @@ import { naira } from "@/lib/format";
 import { STORE_WHATSAPP } from "@/lib/content";
 
 const store = {
-  address: "Prime Mall, No 33 Awolowo Way, opposite Domino's Pizza, Bodija, Ibadan",
-  phones: ["0703 494 7276", "0703 367 6979"],
+  address: "Ibadan, Nigeria · demo store",
+  phones: ["0800 000 0000"],
   hours: [
     ["Mon – Sat", "8:00am – 9:00pm"],
     ["Sunday", "12:00pm – 9:00pm"],
   ],
-  maps: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Vektar Perfumes Prime Mall Bodija Ibadan"),
-  tiktok: "https://www.tiktok.com/@vektarperfumes",
+  maps: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Ibadan, Nigeria"),
 };
 
 const item = {
@@ -30,7 +30,7 @@ export default function Profile() {
   useEffect(() => {
     try {
       // eslint-disable-next-line react-hooks/set-state-in-effect
-      setOrder(JSON.parse(sessionStorage.getItem("vektar-last-order") || "null"));
+      setOrder(JSON.parse(sessionStorage.getItem("ambrelle-last-order") || "null"));
     } catch {}
   }, []);
 
@@ -44,9 +44,7 @@ export default function Profile() {
           <span aria-hidden="true" className="absolute -right-4 top-16 h-2 w-32 -rotate-[52deg] rounded-full bg-gold/35" />
           <div className="flex items-center gap-4">
             <div className="grid h-16 w-16 place-items-center rounded-full bg-ivory/10">
-              <div className="relative h-11 w-11">
-                <Image src="/brand/vektar-crest.png" alt="" fill sizes="44px" className="object-contain" />
-              </div>
+              <Monogram tone="light" className="h-11 w-11 text-2xl" />
             </div>
             <div>
               <p className="text-xs text-ivory/60">Signed in as</p>
@@ -92,7 +90,7 @@ export default function Profile() {
           <motion.section custom={2} variants={item} initial="hidden" animate="show">
             <h2 className="text-xs uppercase tracking-[0.2em] text-muted">Visit the store</h2>
             <div className="mt-3 rounded-2xl border border-line bg-white p-4 text-sm">
-              <p className="font-serif text-lg">Vektar Perfumes</p>
+              <p className="font-serif text-lg">Ambrelle</p>
               <p className="mt-1 text-muted">{store.address}</p>
               <dl className="mt-3 space-y-1 text-xs">
                 {store.hours.map(([d, h]) => (
@@ -110,11 +108,10 @@ export default function Profile() {
             {store.phones.map((p) => (
               <a key={p} href={`tel:${p.replace(/\s/g, "")}`} className={row}><span>Call {p}</span><span className="text-muted">→</span></a>
             ))}
-            <a href={store.tiktok} target="_blank" rel="noopener noreferrer" className={row}><span>Watch our reviews on TikTok</span><span className="text-muted">↗</span></a>
             <Link href="/welcome" className={row}><span>Sign out</span><span className="text-muted">→</span></Link>
           </motion.section>
 
-          <p className="pb-2 text-center text-[11px] text-muted">App concept for Vektar Perfumes · by Bacay</p>
+          <p className="pb-2 text-center text-[11px] text-muted">App concept for Ambrelle · by Bacay</p>
         </div>
       </div>
       <BottomNav />

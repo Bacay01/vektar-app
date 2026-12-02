@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
+import { Monogram } from "@/components/Wordmark";
 import { useRouter } from "next/navigation";
 import MorphButton from "@/components/MorphButton";
 
@@ -35,9 +35,7 @@ export default function Login() {
         ←
       </Link>
 
-      <div className="relative mt-6 h-14 w-14">
-        <Image src="/brand/vektar-crest.png" alt="Vektar" fill sizes="56px" className="object-contain" />
-      </div>
+      <Monogram className="mt-6 h-14 w-14 text-3xl" />
 
       <h1 className="mt-5 font-serif text-4xl font-medium">Welcome back</h1>
       <p className="mt-2 text-sm text-muted">Sign in to shop your signature scents.</p>
@@ -86,7 +84,7 @@ export default function Login() {
       </Link>
 
       <p className="mt-auto pt-6 text-center text-xs text-muted">
-        New to Vektar? <span className="text-gold-deep">Create account</span>
+        New to Ambrelle? <span className="text-gold-deep">Create account</span>
       </p>
     </main>
   );

@@ -52,7 +52,7 @@ export default function Checkout() {
       name: form.name.trim().split(" ")[0],
     };
     try {
-      sessionStorage.setItem("vektar-last-order", JSON.stringify(order));
+      sessionStorage.setItem("ambrelle-last-order", JSON.stringify(order));
     } catch {}
     clear();
     router.push("/order-placed");

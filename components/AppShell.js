@@ -1,9 +1,9 @@
-import Image from "next/image";
+import { Wordmark } from "@/components/Wordmark";
 
 const features = [
   "Signature scent requests straight to WhatsApp",
   "Layering combos as one-tap bundles",
-  "Vektar's own reviews on every perfume",
+  "Staff reviews on every perfume",
   "Pickup or delivery, with the price shown upfront",
 ];
 
@@ -12,12 +12,10 @@ export default function AppShell({ children }) {
     <div className="min-h-svh lg:flex lg:items-center lg:justify-center lg:gap-20 lg:px-10 md:py-10">
       {/* desktop showcase panel */}
       <aside className="hidden max-w-sm lg:block">
-        <div className="relative h-24 w-32">
-          <Image src="/brand/vektar-logo.png" alt="Vektar — Luxury and Lifestyle" fill sizes="128px" className="object-contain object-left" />
-        </div>
+        <Wordmark className="text-3xl" />
         <p className="mt-8 text-[11px] uppercase tracking-[0.3em] text-gold-deep">App concept</p>
-        <h1 className="mt-3 font-serif text-5xl font-medium leading-[1.02]">Vektar, in your customers&apos; pocket.</h1>
-        <p className="mt-5 leading-relaxed text-muted">A mobile shopping experience for Vektar Perfumes, Prime Mall, Bodija. Try it in the phone on the right.</p>
+        <h1 className="mt-3 font-serif text-5xl font-medium leading-[1.02]">A perfume store, in your pocket.</h1>
+        <p className="mt-5 leading-relaxed text-muted">A mobile shopping app concept for Ambrelle, a fictional perfume store in Ibadan. Try it in the phone on the right.</p>
         <ul className="mt-6 space-y-3 text-sm">
           {features.map((f) => (
             <li key={f} className="flex gap-3">
@@ -35,7 +33,7 @@ export default function AppShell({ children }) {
           {children}
         </div>
         <p className="mt-5 hidden text-center text-[11px] uppercase tracking-[0.3em] text-muted md:block lg:hidden">
-          App concept for Vektar Perfumes · by Bacay
+          App concept for Ambrelle · by Bacay
         </p>
       </div>
     </div>

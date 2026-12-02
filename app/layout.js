@@ -7,8 +7,8 @@ const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600"
 const jost = Jost({ subsets: ["latin"], variable: "--font-jost" });
 
 export const metadata = {
-  title: "Vektar — App concept",
-  description: "A mobile shopping app concept for Vektar Perfumes, Ibadan.",
+  title: "Ambrelle — App concept",
+  description: "A mobile shopping app concept for Ambrelle, a fictional perfume store in Ibadan.",
   robots: { index: false, follow: false },
 };
 

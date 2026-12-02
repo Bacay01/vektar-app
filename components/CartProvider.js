@@ -4,7 +4,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { getProduct } from "@/lib/products";
 
 const CartContext = createContext(null);
-const KEY = "vektar-cart";
+const KEY = "ambrelle-cart";
 
 export default function CartProvider({ children }) {
   const [items, setItems] = useState([]);
