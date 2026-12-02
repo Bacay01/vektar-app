@@ -4,6 +4,21 @@ A mobile shopping app concept for **Ambrelle**, a fictional luxury perfume store
 
 > Demo project for my portfolio. Ambrelle is not a real store: there are no real payments, orders or accounts.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/splash.png" width="200" alt="Splash screen"><br><sub>Splash</sub></td>
+    <td align="center"><img src="docs/screenshots/login.png" width="200" alt="Login screen"><br><sub>Login</sub></td>
+    <td align="center"><img src="docs/screenshots/signature.png" width="200" alt="Signature scent request"><br><sub>Signature scent</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/checkout.png" width="200" alt="Checkout screen"><br><sub>Checkout</sub></td>
+    <td align="center"><img src="docs/screenshots/order-placed.png" width="200" alt="Order placed screen"><br><sub>Order placed</sub></td>
+    <td align="center"><img src="docs/screenshots/profile.png" width="200" alt="Profile screen"><br><sub>Profile</sub></td>
+  </tr>
+</table>
+
 ## The flow
 
 Splash → Welcome → Login → Home → Product → Bag → Checkout → Order placed → Profile

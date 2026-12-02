@@ -44,7 +44,7 @@ export default function Checkout() {
 
   function placeOrder() {
     const order = {
-      id: "VK" + Math.floor(100000 + Math.random() * 900000),
+      id: "AM" + Math.floor(100000 + Math.random() * 900000),
       items: lines.map((l) => ({ slug: l.slug, name: l.product.name, image: l.product.image, qty: l.qty })),
       total,
       delivery: deliveryOptions.find((o) => o.id === delivery),

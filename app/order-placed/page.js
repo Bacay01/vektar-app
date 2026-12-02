@@ -30,7 +30,7 @@ export default function OrderPlaced() {
       <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }} className="w-full">
         <h1 className="mt-8 font-serif text-4xl">Order placed!</h1>
         <p className="mx-auto mt-3 max-w-[16rem] text-sm text-ivory/70">
-          {order ? <>Thank you{order.name ? `, ${order.name}` : ""}. Order <span className="text-gold">#{order.id}</span> is confirmed — {order.delivery.id === "pickup" ? "we'll call you when it's ready at Prime Mall." : `arriving in ${order.delivery.eta}.`}</> : "Thank you for shopping with Vektar."}
+          {order ? <>Thank you{order.name ? `, ${order.name}` : ""}. Order <span className="text-gold">#{order.id}</span> is confirmed — {order.delivery.id === "pickup" ? "we'll call you when it's ready at Prime Mall." : `arriving in ${order.delivery.eta}.`}</> : "Thank you for shopping with Ambrelle."}
         </p>
 
         {order && (
